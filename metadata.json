@@ -1,0 +1,6 @@
+{
+  "name": "PrismShare - Native TikTok Mobile App",
+  "description": "Cross-platform mobile phone app with native share sheet extension, liquid glass UI system, offline PWA capabilities, and watermark-free TikTok media downloader engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

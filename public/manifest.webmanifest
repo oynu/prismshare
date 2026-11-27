@@ -1,0 +1,60 @@
+{
+  "name": "PrismShare - Native TikTok Media Engine",
+  "short_name": "PrismShare",
+  "description": "Clean watermark-free TikTok media downloader engine with dual-ingestion share sheet integration & local media vault.",
+  "start_url": "/",
+  "id": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "background_color": "#07090e",
+  "theme_color": "#07090e",
+  "orientation": "portrait",
+  "categories": ["utilities", "multimedia", "video"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "share_target": {
+    "action": "/",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "shortcuts": [
+    {
+      "name": "Extract Media",
+      "short_name": "Extract",
+      "description": "Paste and extract clean TikTok video",
+      "url": "/?tab=downloader",
+      "icons": [{ "src": "/icon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "Saved Vault",
+      "short_name": "Vault",
+      "description": "View downloaded videos & audios",
+      "url": "/?tab=vault",
+      "icons": [{ "src": "/icon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "Share Sheet Demo",
+      "short_name": "Share Test",
+      "description": "Test Way 2 Native OS Share Sheet Ingestion",
+      "url": "/?tab=tiktok_feed",
+      "icons": [{ "src": "/icon.svg", "sizes": "any" }]
+    }
+  ]
+}
